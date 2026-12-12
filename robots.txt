@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dayspan.wgamecloud.com/sitemap.xml
